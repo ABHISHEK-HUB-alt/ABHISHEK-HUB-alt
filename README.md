@@ -43,10 +43,10 @@ A food delivery application built with HTML, CSS, JavaScript, Flask, and MySQL. 
 **Tech:** Python · Flask · MySQL · HTML · CSS · JavaScript  
 [View Repository](https://github.com/ABHISHEK-HUB-alt/FoodieGo)
 
-### 2. SpendSense Lite — Expense Tracker API
-A beginner-friendly expense tracking REST API built with FastAPI and Python. Supports adding and viewing expense records through API endpoints.
+### 2. SpendSense Lite — Expense Tracking REST API
+A Python and FastAPI backend with SQLite persistence, complete expense CRUD operations, category filtering, pagination, spending summaries, Pydantic validation, and automated API tests.
 
-**Tech:** Python · FastAPI · Pydantic · REST API  
+**Tech:** Python · FastAPI · SQLite · Pydantic · Pytest  
 [View Repository](https://github.com/ABHISHEK-HUB-alt/spendsense-lite)
 
 ### 3. Personal Portfolio
