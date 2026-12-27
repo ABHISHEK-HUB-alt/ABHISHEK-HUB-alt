@@ -1,16 +1,87 @@
-## Hi there 👋
+# Hi, I'm Abhishek S Nayak 👋
 
-<!--
-**ABHISHEK-HUB-alt/ABHISHEK-HUB-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | Backend Developer | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+📍 Bengaluru, Karnataka, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Computer Science / Information Science graduate and an aspiring Python Developer who enjoys building practical applications, backend services, and REST APIs. I’m focused on strengthening my problem-solving skills and creating projects that solve real-world problems.
+
+[![GitHub](https://img.shields.io/badge/GitHub-ABHISHEK--HUB--alt-181717?style=for-the-badge&logo=github)](https://github.com/ABHISHEK-HUB-alt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abhishek-s-nayak-7bb5a8331/)
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 BE in Information Science and Engineering — Rajeev Institute of Technology (2022–2026)
+- 💼 Completed a 6-month internship at MindMatrix.
+- 🐍 Interested in Python development, backend engineering, and API development.
+- 🔧 Building projects with Python, FastAPI, Flask, and MySQL.
+- 🌱 Currently improving my Python, SQL, REST API, and AI integration skills.
+- 🎯 Looking for entry-level Python Developer / Backend Developer opportunities.
+
+---
+
+## 🛠️ Tech Stack
+
+| Area | Technologies |
+|---|---|
+| Programming | Python, JavaScript |
+| Backend | FastAPI, Flask, Django, REST APIs |
+| Frontend | HTML, CSS, JavaScript, React (learning) |
+| Database | MySQL, SQLite |
+| Tools | Git, GitHub, VS Code, Postman |
+| Interests | AI integration, automation, backend development |
+
+---
+
+## 🚀 Projects
+
+### 1. FoodieGo — Food Delivery Web Application
+A food delivery application built with HTML, CSS, JavaScript, Flask, and MySQL. Includes user registration and login, checkout, order history, and an admin dashboard for managing orders.
+
+**Tech:** Python · Flask · MySQL · HTML · CSS · JavaScript  
+[View Repository](https://github.com/ABHISHEK-HUB-alt/FoodieGo)
+
+### 2. SpendSense Lite — Expense Tracker API
+A beginner-friendly expense tracking REST API built with FastAPI and Python. Supports adding and viewing expense records through API endpoints.
+
+**Tech:** Python · FastAPI · Pydantic · REST API  
+[View Repository](https://github.com/ABHISHEK-HUB-alt/spendsense-lite)
+
+### 3. Personal Portfolio
+A simple personal portfolio website to present my profile and work.
+
+**Tech:** HTML · CSS  
+[View Repository](https://github.com/ABHISHEK-HUB-alt/portfolio)
+
+### 4. Karnataka Trails — Karnataka Tourist Places Explorer
+A project in progress to explore tourist destinations across Karnataka, with destination information and search functionality through a FastAPI backend.
+
+**Tech:** Python · FastAPI · REST API
+
+### 5. Violence Detection System using MobileNetV2
+An academic project exploring video-frame based violence detection using Python, OpenCV, and a MobileNetV2 model, with a FastAPI backend for model predictions.
+
+**Tech:** Python · FastAPI · OpenCV · MobileNetV2
+
+---
+
+## 📚 Currently Learning
+
+- Writing clean, reusable Python code
+- SQL queries, joins, and database design
+- Building and testing REST APIs
+- Backend development with FastAPI and Django
+- Integrating AI capabilities into applications
+
+---
+
+## 🤝 Let's Connect
+
+- **GitHub:** [ABHISHEK-HUB-alt](https://github.com/ABHISHEK-HUB-alt)
+- **LinkedIn:** [Abhishek S Nayak](https://www.linkedin.com/in/abhishek-s-nayak-7bb5a8331/)
+
+---
+
+⭐ Thanks for visiting my profile! I'm always open to learning, collaborating, and connecting with developers.
